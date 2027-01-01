@@ -443,8 +443,8 @@ def review_outline(job):
 
 
 def main():
-    st.set_page_config(page_title="Thesis Agent", page_icon="📚")
-    st.title("Thesis Agent")
+    st.set_page_config(page_title="Thesis Assistant", page_icon="📚")
+    st.title("Thesis Writing Assistant with Google Gemini")
     remove_stale_jobs()
     st.write(
         "Upload research papers and a complete LaTeX template ZIP. The app "
