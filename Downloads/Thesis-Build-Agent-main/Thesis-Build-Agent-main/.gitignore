@@ -1,0 +1,9 @@
+.streamlit/secrets.toml
+__pycache__/
+tests/
+.venv/
+!tests/
+tests/*
+!tests/test_app.py
+!tests/test_hosted_workflow.py
+

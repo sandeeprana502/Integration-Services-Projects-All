@@ -1,0 +1,59 @@
+{
+  "chapters": [
+    {
+      "title": "Introduction",
+      "sections": [
+        "Problem statement: IoT devices need high availability and low latency in dense networks, but traditional OMA techniques cannot meet bandwidth and latency demands. NOMA is promising but requires efficient user pairing and power allocation under imperfect SIC."
+      ],
+      "papers": [
+        "A Q-NF Pairing in NOMA-IoT System Under Im-SIC"
+      ]
+    },
+    {
+      "title": "Literature Review",
+      "sections": [
+        "User mobility violates NOMA channel gain conditions in Rayleigh fading channels"
+      ],
+      "papers": [
+        "Dynamic Power Allocation for NOMA Systems Under User Mobility"
+      ]
+    },
+    {
+      "title": "User Pairing and Power Allocation",
+      "sections": [
+        "Quadrature Near-Far (Q-NF) pairing scheme for NOMA systems under Im-SIC",
+        "Lower bounds for power allocation coefficients to optimize performance while meeting minimum rate constraints"
+      ],
+      "papers": [
+        "A Q-NF Pairing in NOMA-IoT System Under Im-SIC",
+        "Dynamic Power Allocation for NOMA Systems Under User Mobility"
+      ]
+    },
+    {
+      "title": "Performance Analysis",
+      "sections": [
+        "Simulation results show Q-NF pairing outperforms others in sum-rate capacity, BER, and outage probability",
+        "For 10 users: specific pairing like (U1,U5), (U6,U4), (U2,U7), (U10,U3), (U8,U9) with max 2 users per sub-channel (bk,n=2)",
+        "Path loss exponent \u03c7=3.76"
+      ],
+      "papers": [
+        "A Q-NF Pairing in NOMA-IoT System Under Im-SIC"
+      ]
+    },
+    {
+      "title": "Conclusions and Future Work",
+      "sections": [
+        "Overall conclusions across the included studies",
+        "Limitations across the research",
+        "Future work and research scope"
+      ],
+      "papers": [
+        "Conference -1",
+        "Conference -2",
+        "Journal -Paper1",
+        "Journal -Paper2",
+        "Journal -Paper3"
+      ]
+    }
+  ]
+}

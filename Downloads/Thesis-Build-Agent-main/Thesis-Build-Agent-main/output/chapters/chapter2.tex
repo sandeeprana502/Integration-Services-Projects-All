@@ -1,0 +1,152 @@
+\chapter{Literature Review}\label{literature-review}
+
+\section{User mobility violates NOMA channel gain conditions in Rayleigh
+fading
+channels}\label{user-mobility-violates-noma-channel-gain-conditions-in-rayleigh-fading-channels}
+
+I need to write a 600-word summary of ``Paper 1'' in markdown format
+without the section heading. I must cite using only the keys from the
+supplied material (which are just \texttt{{[}{]}} in this case), and
+show figures as \texttt{{[}TODO-FIGURE:\ description{]}}. I should use
+only facts and numbers found in the supplied material without inventing
+anything.
+
+Let me analyze what's in the supplied material:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The paper is about ``Adaptive User Pairing for Downlink NOMA System
+  with Imperfect SIC''
+\item
+  It's a 5G and beyond research paper
+\item
+  The problem: Downlink NOMA systems with imperfect SIC
+\item
+  The method: Adaptive User Pairing (A-UP) algorithm
+\item
+  Key results:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    NOMA with imperfect SIC isn't always superior to OMA
+  \item
+    A-UP outperforms state-of-the-art pairing algorithms
+  \item
+    They use log rate (LR) and discrete rate (DR) models in simulations
+  \end{itemize}
+\item
+  The paper derives bounds on channel coefficients and power allocation
+  for achieving better NOMA rates
+\item
+  They introduce a parameter \(\beta\) \(\in\) {[}0, 1{]} that
+  represents the imperfection in SIC (\(\beta\)=0 means perfect SIC)
+\item
+  They have a Minimum SINR Difference (MSD) criterion for pairing users
+\item
+  The paper shows that for certain values of \(\alpha_{s}\) (power
+  allocation), the NOMA rates may be less than OMA rates
+\item
+  The paper has a table showing different cases of user pairing
+\end{enumerate}
+
+The author notes mention: - Previous section ended: ``the A-UP algorithm
+provides a robust solution to the trade-off between imperfect SIC NOMA
+and OMA, it doesn't provide metrics for the computational overhead
+required to implement the algorithm in practical systems.'' - Ninth
+point: ``the work does not explore the impact of different types of
+imperfect SIC beyond the single parameter \(\beta\)'' - Tenth point:
+``the paper does not address the impact of time-varying channel
+conditions on the performance of the A-UP algorithm''
+
+I need to write a summary of about 600 words that covers: - Problem -
+Method - Key results with numbers - Limitations
+
+But I must be careful to only use facts and numbers from the supplied
+material. I shouldn't invent anything.
+
+Let me draft the summary in my own words, keeping it under 600 words:
+
+Problem: Downlink NOMA systems with imperfect SIC Method: Adaptive User
+Pairing (A-UP) algorithm Key results: NOMA with imperfect SIC isn't
+always superior to OMA; A-UP outperforms state-of-the-art pairing
+algorithms; uses log rate (LR) and discrete rate (DR) models
+Limitations: Doesn't provide metrics for computational overhead; doesn't
+explore impact of different types of imperfect SIC beyond single
+parameter \(\beta\); doesn't address time-varying channel conditions
+
+I'll write this in markdown format without the section heading, using
+citations as \citep{key} with just \texttt{{[}{]}} as the key (since the
+instructions say to use only these keys: \texttt{{[}{]}}). I'll show
+figures as \texttt{{[}TODO-FIGURE:\ description{]}}.
+
+Let me check the word count as I go. I need to be careful not to invent
+facts or numbers.
+
+I'll structure it as: 1. Problem statement 2. Methodology 3. Key results
+with numbers 4. Limitations
+
+I'll make sure to write in my own words but only using facts from the
+material.
+
+Let me draft the summary:
+
+This paper addresses the problem of downlink non-orthogonal multiple
+access (NOMA) systems with imperfect successive interference
+cancellation (SIC). The authors derive channel coefficient and power
+allocation bounds to determine when NOMA can achieve higher rates than
+orthogonal multiple access (OMA) systems in the presence of imperfect
+SIC. The proposed Adaptive User Pairing (A-UP) algorithm uses minimum
+signal-to-interference-plus-noise ratio (SINR) difference criteria to
+optimize user pairing while accounting for the imperfection parameter
+\(\beta\) \(\in\) {[}0, 1{]}, where \(\beta\) = 0 represents perfect
+SIC.
+
+Key results demonstrate that NOMA with imperfect SIC is not always
+superior to OMA systems, contradicting common assumptions in the
+literature. Through extensive simulations using log rate (LR) and
+discrete rate (DR) models, the A-UP algorithm outperforms
+state-of-the-art pairing schemes in imperfect SIC scenarios. The paper
+establishes that for a given user pair, the algorithm ensures both users
+achieve higher rates than their OMA counterparts when the channel gain
+difference satisfies the minimum SINR difference (MSD) criterion. The
+authors derive mathematical bounds on power allocation \(\alpha_{s}\)
+that guarantee NOMA rates exceed OMA rates for both users, showing that
+\(\alpha_{s}\) must satisfy 0 \textless{} \(\alpha_{s}\) \textless{} 0.5
+for the weak user and specific constraints derived from the imperfection
+parameter \(\beta\).
+
+The work provides the first theoretical framework for analyzing the
+trade-off between imperfect SIC NOMA and OMA systems. It shows that the
+imperfection parameter \(\beta\) significantly impacts system
+performance, with the relationship between \(\beta\) and achievable
+rates described by the derived bounds. The paper introduces a practical
+pairing algorithm that handles the complexity of imperfect SIC by
+ensuring that user pairs with sufficient channel gain differences are
+paired as NOMA users, while others are treated as OMA users. This
+approach addresses the critical issue that conventional pairing schemes
+do not consider the effect of imperfect SIC.
+
+The A-UP algorithm operates by first calculating SINR values for all
+users, then grouping them into two sets with mid users at the top of
+each stack. It then computes the MSD criterion to determine whether
+consecutive users from both stacks can be paired as NOMA users. If the
+MSD condition is satisfied, users are paired; otherwise, the algorithm
+swaps users to find a better pairing configuration. The algorithm
+terminates when all possible pairs have been evaluated, with users that
+cannot satisfy the MSD condition designated as OMA users.
+
+The current study provides a valuable foundation for understanding when
+NOMA can be superior to OMA in practical systems with imperfect SIC.
+However, the work has limitations. {[}TODO: Specific computational
+overhead metrics for implementing A-UP in practical systems{]}. The
+analysis does not explore the impact of different types of imperfect SIC
+beyond the single parameter \(\beta\), which may better model real-world
+systems experiencing varying levels of SIC imperfection. Additionally,
+the paper does not address the impact of time-varying channel conditions
+on the performance of the A-UP algorithm, which is critical for
+practical deployments where channel conditions change over time.
+{[}TODO-FIGURE: System model showing downlink NOMA with imperfect SIC{]}
+{[}TODO-FIGURE: A-UP algorithm flowchart{]}
